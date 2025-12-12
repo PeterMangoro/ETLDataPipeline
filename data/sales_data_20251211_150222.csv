@@ -1,0 +1,201 @@
+order_id,customer_id,customer_name,product_id,product_name,category,quantity,unit_price,total_amount,order_date,region,status,discount
+ORD90778,CUST7551,Customer_3572,P001,Laptop,Electronics,5,999.99,4999.95,2025-11-17,Central,cancelled,0
+ORD56783,CUST4461,,P004,Monitor,Electronics,2,299.99,599.98,2025-09-26,South,shipped,0
+ORD15597,CUST3055,Customer_8651,P008,Pen Set,Office Supplies,4,,79.96,2025-11-11,East,pending,0
+ORD53833,CUST2056,Customer_2264,P007,Notebook,Office Supplies,2,9.99,19.98,2025-11-10,West,cancelled,0
+ORD79173,CUST1104,Customer_5339,P004,Monitor,Electronics,3,299.99,899.97,2025-10-14,South,pending,0
+ORD13373,CUST6824,Customer_2522,P003,Keyboard,Electronics,4,79.99,319.96,2025-10-25,North,pending,0
+ORD15838,CUST3829,Customer_9265,P006,Desk,Furniture,1,363.9909,363.99,2025-12-02,East,completed,0.09
+ORD64898,CUST4273,Customer_3514,P004,Monitor,Electronics,5,,1409.95,2025-11-29,North,pending,0.06
+ORD93078,CUST6670,Customer_2289,P002,Mouse,Electronics,1,,29.99,2025-10-02,South,completed,0
+ORD37541,CUST8988,Customer_2272,P007,Notebook,Office Supplies,2,9.99,19.98,2025-10-23,North,cancelled,0
+ORD76814,CUST5711,Customer_8393,P004,Monitor,Electronics,2,254.9915,509.98,2025-10-02,North,shipped,0.15
+ORD63292,CUST8978,Customer_5946,P006,Desk,Furniture,5,399.99,1999.95,2025-10-17,East,shipped,0
+ORD57183,CUST2722,Customer_6064,P001,Laptop,Electronics,1,999.99,999.99,2025-10-31,Central,completed,0
+ORD32358,CUST7190,Customer_2169,P006,Desk,Furniture,2,359.99100000000004,719.98,2025-12-01,West,completed,0.1
+ORD48785,CUST1690,Customer_1664,P001,Laptop,Electronics,5,799.9920000000001,3999.96,2025-09-29,South,cancelled,0.2
+ORD57124,CUST5604,Customer_7037,P003,Keyboard,Electronics,2,79.99,159.98,2025-12-09,South,cancelled,0
+ORD34250,CUST2753,Customer_2029,P001,Laptop,Electronics,2,,1999.98,2025-10-19,South,shipped,0
+ORD18728,CUST2080,Customer_4573,P007,Notebook,Office Supplies,2,8.6913,17.38,2025-11-28,Central,completed,0.13
+ORD83777,CUST2029,Customer_5683,P005,Desk Chair,Furniture,3,199.99,599.97,invalid-date,East,pending,0
+ORD41341,CUST6458,Customer_6188,P003,Keyboard,Electronics,1,67.1916,67.19,2025-11-05,East,pending,0.16
+ORD93043,CUST9024,Customer_2191,P002,Mouse,Electronics,4,29.99,119.96,2025-09-29,North,pending,0
+ORD37408,CUST6060,Customer_8468,P007,Notebook,Office Supplies,1,9.99,9.99,2025-10-28,North,completed,0
+ORD51609,CUST7216,Customer_1454,P006,Desk,Furniture,1,399.99,399.99,2025-12-10,East,cancelled,0
+ORD87664,CUST3501,Customer_1254,P008,Pen Set,Office Supplies,2,17.991,35.98,2025-10-12,South,shipped,0.1
+ORD66388,CUST5431,Customer_3557,P006,Desk,Furniture,5,399.99,1999.95,2025-12-11,East,cancelled,0
+ORD98400,CUST4645,Customer_8472,P005,Desk Chair,Furniture,1,199.99,199.99,2025-10-16,Central,cancelled,0
+ORD76425,CUST6734,Customer_3409,P005,Desk Chair,Furniture,3,199.99,599.97,2025-10-02,North,cancelled,0
+ORD79675,CUST4451,Customer_1056,P008,Pen Set,Office Supplies,3,17.7911,53.37,2025-10-07,Central,shipped,0.11
+ORD52916,CUST2646,Customer_8263,P005,Desk Chair,Furniture,3,199.99,599.97,2025-11-04,South,pending,0
+ORD51264,CUST9060,Customer_1634,P004,Monitor,Electronics,3,299.99,899.97,2025-12-05,North,cancelled,0
+ORD98897,CUST8764,Customer_7875,P002,Mouse,Electronics,3,29.99,89.97,2025-10-07,Central,completed,0
+ORD81554,CUST4480,Customer_7261,P006,Desk,Furniture,1,399.99,399.99,2025-11-21,North,cancelled,0
+ORD73470,CUST5427,Customer_1846,P001,Laptop,Electronics,4,,3519.96,2025-11-17,South,cancelled,0.12
+ORD20253,CUST6599,Customer_3316,P008,Pen Set,Office Supplies,5,18.990499999999997,94.95,2025-09-12,Central,completed,0.05
+ORD50738,CUST8266,Customer_6372,P004,Monitor,Electronics,2,299.99,599.98,2025-10-04,South,completed,0
+ORD23968,CUST2176,Customer_6462,P004,Monitor,Electronics,1,299.99,299.99,invalid-date,East,shipped,0
+ORD58399,CUST4468,Customer_9788,P005,Desk Chair,Furniture,4,197.9901,791.96,2025-11-06,East,pending,0.01
+ORD43630,CUST3481,Customer_7351,P008,Pen Set,Office Supplies,3,16.5917,49.78,invalid-date,Central,pending,0.17
+ORD62985,CUST7673,,P004,Monitor,Electronics,3,299.99,899.97,2025-12-08,Central,completed,0
+ORD83381,CUST7099,Customer_9208,P008,Pen Set,Office Supplies,5,19.99,99.95,2025-11-18,Central,completed,0
+ORD21605,CUST2192,Customer_1340,P006,Desk,Furniture,1,399.99,399.99,2025-11-17,East,shipped,0
+ORD65054,CUST4714,Customer_6342,P004,Monitor,Electronics,1,299.99,299.99,2025-09-20,South,pending,0
+ORD47391,CUST6728,Customer_2351,P003,Keyboard,Electronics,4,79.99,319.96,2025-12-04,North,completed,0
+ORD50774,CUST7704,Customer_6472,P002,Mouse,Electronics,1,29.99,29.99,2025-10-20,East,cancelled,0
+ORD96309,CUST1005,Customer_4048,P003,Keyboard,Electronics,4,77.5903,310.36,2025-10-31,East,pending,0.03
+ORD87544,CUST2177,Customer_7697,P005,Desk Chair,Furniture,3,171.9914,515.97,2025-11-23,South,pending,0.14
+ORD73266,CUST7639,Customer_1422,P004,Monitor,Electronics,3,,755.97,2025-11-03,Central,completed,0.16
+ORD38421,CUST9194,Customer_1619,P002,Mouse,Electronics,5,29.99,149.95,2025-09-29,South,completed,0
+ORD18010,CUST4466,Customer_5102,P003,Keyboard,Electronics,5,79.99,399.95,2025-12-05,South,completed,0
+ORD91490,CUST7051,Customer_1078,P006,Desk,Furniture,5,359.99100000000004,1799.96,2025-10-23,Central,cancelled,0.1
+ORD80934,CUST6377,Customer_3562,P005,Desk Chair,Furniture,1,199.99,199.99,2025-09-14,South,cancelled,0
+ORD24225,CUST6202,Customer_5762,P003,Keyboard,Electronics,5,79.99,399.95,2025-10-01,West,shipped,0
+ORD14131,CUST5716,Customer_3217,P004,Monitor,Electronics,4,254.9915,1019.97,invalid-date,East,cancelled,0.15
+ORD39218,CUST6295,Customer_3732,P001,Laptop,Electronics,2,929.9907,1859.98,2025-11-04,North,cancelled,0.07
+ORD44637,CUST8670,Customer_4334,P008,Pen Set,Office Supplies,4,19.99,79.96,2025-10-05,North,shipped,0
+ORD60146,CUST5957,Customer_6325,P008,Pen Set,Office Supplies,4,16.3918,65.57,invalid-date,Central,cancelled,0.18
+ORD91288,CUST4508,Customer_4210,P002,Mouse,Electronics,2,25.7914,51.58,2025-10-30,Central,cancelled,0.14
+ORD36799,CUST8472,Customer_7830,P008,Pen Set,Office Supplies,2,19.99,39.98,2025-09-21,Central,shipped,0
+ORD63851,CUST5603,Customer_5071,P005,Desk Chair,Furniture,3,199.99,599.97,invalid-date,West,cancelled,0
+ORD36466,CUST8766,Customer_3697,P007,Notebook,Office Supplies,2,9.99,19.98,2025-11-25,South,pending,0
+ORD36895,CUST5812,Customer_8640,P002,Mouse,Electronics,4,29.99,119.96,2025-10-13,South,pending,0
+ORD37102,CUST2068,Customer_8755,P007,Notebook,Office Supplies,1,9.99,9.99,2025-09-27,South,completed,0
+ORD58774,CUST8458,Customer_2427,P004,Monitor,Electronics,3,299.99,899.97,2025-11-23,North,pending,0
+ORD57552,CUST6230,Customer_1040,P005,Desk Chair,Furniture,1,199.99,199.99,2025-09-28,East,pending,0
+ORD27169,CUST8054,Customer_8885,P001,Laptop,Electronics,5,999.99,4999.95,2025-11-28,Central,pending,0
+ORD16894,CUST6887,Customer_1380,P006,Desk,Furniture,2,399.99,799.98,2025-10-19,North,pending,0
+ORD72562,CUST6729,Customer_6774,P004,Monitor,Electronics,4,299.99,1199.96,2025-11-05,Central,completed,0
+ORD39186,CUST1229,Customer_1387,P002,Mouse,Electronics,5,29.99,149.95,2025-09-24,South,completed,0
+ORD92947,CUST6468,Customer_7750,P004,Monitor,Electronics,2,299.99,599.98,2025-09-19,East,pending,0
+ORD78922,CUST4457,Customer_1944,P001,Laptop,Electronics,5,999.99,4999.95,2025-09-27,East,pending,0
+ORD49057,CUST3076,Customer_4736,P006,Desk,Furniture,5,399.99,1999.95,2025-10-17,South,completed,0
+ORD60102,CUST9160,Customer_2230,P007,Notebook,Office Supplies,1,,9.99,2025-09-13,West,shipped,0
+ORD44738,CUST9149,Customer_7588,P002,Mouse,Electronics,4,28.190599999999996,112.76,2025-12-04,East,cancelled,0.06
+ORD49630,CUST3691,Customer_4476,P003,Keyboard,Electronics,5,79.99,399.95,2025-09-13,West,pending,0
+ORD44416,CUST8316,Customer_4064,P003,Keyboard,Electronics,4,72.7909,291.16,2025-12-11,West,cancelled,0.09
+ORD63273,CUST9045,Customer_7109,P007,Notebook,Office Supplies,3,9.99,29.97,invalid-date,North,cancelled,0
+ORD52384,CUST1790,Customer_4254,P008,Pen Set,Office Supplies,3,19.99,59.97,2025-11-05,East,pending,0
+ORD63663,CUST4121,Customer_1429,P008,Pen Set,Office Supplies,4,18.1909,72.76,2025-10-04,South,cancelled,0.09
+ORD56150,CUST5017,Customer_3887,P008,Pen Set,Office Supplies,2,19.99,39.98,2025-11-09,South,pending,0
+ORD89261,CUST3549,Customer_2308,P003,Keyboard,Electronics,1,79.99,79.99,2025-12-09,North,shipped,0
+ORD56659,CUST4159,Customer_1481,P008,Pen Set,Office Supplies,5,19.99,99.95,2025-10-25,Central,shipped,0
+ORD70096,CUST4445,,P003,Keyboard,Electronics,2,79.99,159.98,2025-09-18,West,completed,0
+ORD13063,CUST7070,Customer_6181,P005,Desk Chair,Furniture,2,199.99,399.98,2025-10-27,North,shipped,0
+ORD13157,CUST6795,Customer_5332,P008,Pen Set,Office Supplies,3,19.390299999999996,58.17,2025-11-15,North,pending,0.03
+ORD50648,CUST2490,Customer_3523,P008,Pen Set,Office Supplies,1,19.99,19.99,2025-12-07,South,cancelled,0
+ORD95873,CUST5811,Customer_4069,P002,Mouse,Electronics,1,29.99,29.99,2025-11-21,Central,shipped,0
+ORD40705,CUST8167,Customer_7789,P005,Desk Chair,Furniture,4,169.9915,679.97,2025-09-23,Central,pending,0.15
+ORD70905,CUST5375,Customer_3682,P006,Desk,Furniture,2,367.99080000000004,735.98,2025-10-18,North,cancelled,0.08
+ORD30698,CUST9487,Customer_8101,P007,Notebook,Office Supplies,1,9.99,9.99,2025-10-29,North,shipped,0
+ORD78596,CUST3221,Customer_7392,P001,Laptop,Electronics,2,879.9912,1759.98,2025-11-05,Central,shipped,0.12
+ORD48009,CUST4443,Customer_5429,P003,Keyboard,Electronics,5,79.99,399.95,2025-09-28,East,completed,0
+ORD81495,CUST4553,Customer_9428,P001,Laptop,Electronics,1,999.99,999.99,2025-10-20,West,pending,0
+ORD32607,CUST8037,Customer_2365,P003,Keyboard,Electronics,4,72.7909,291.16,2025-11-11,Central,shipped,0.09
+ORD90597,CUST7440,Customer_6955,P002,Mouse,Electronics,4,29.99,119.96,2025-11-18,Central,completed,0
+ORD86464,CUST8357,,P002,Mouse,Electronics,4,29.99,119.96,2025-10-03,North,cancelled,0
+ORD11625,CUST4495,Customer_6906,P001,Laptop,Electronics,3,999.99,2999.97,2025-10-01,South,shipped,0
+ORD53277,CUST7065,Customer_6303,P002,Mouse,Electronics,5,24.891699999999997,124.46,2025-10-15,East,completed,0.17
+ORD26460,CUST6846,Customer_8880,P006,Desk,Furniture,5,,1999.95,2025-11-26,East,pending,0
+ORD13865,CUST3922,Customer_6814,P008,Pen Set,Office Supplies,2,19.99,39.98,2025-10-21,South,shipped,0
+ORD55556,CUST9620,Customer_8386,P008,Pen Set,Office Supplies,4,19.99,79.96,2025-09-15,North,completed,0
+ORD92240,CUST2619,Customer_1560,P004,Monitor,Electronics,3,299.99,899.97,2025-10-05,Central,completed,0
+ORD88718,CUST6996,Customer_5866,P003,Keyboard,Electronics,2,79.99,159.98,2025-12-08,South,shipped,0
+ORD22249,CUST3755,Customer_5322,P006,Desk,Furniture,3,379.9905,1139.97,2025-09-26,South,cancelled,0.05
+ORD62402,CUST7786,Customer_9720,P003,Keyboard,Electronics,5,79.99,399.95,2025-10-26,East,completed,0
+ORD38114,CUST9470,Customer_2982,P003,Keyboard,Electronics,2,76.79039999999999,153.58,2025-11-07,East,cancelled,0.04
+ORD54922,CUST1622,Customer_4680,P008,Pen Set,Office Supplies,3,19.99,59.97,2025-09-13,North,completed,0
+ORD97647,CUST3674,Customer_4523,P008,Pen Set,Office Supplies,1,19.99,19.99,2025-10-10,West,shipped,0
+ORD83952,CUST5979,Customer_3619,P006,Desk,Furniture,2,399.99,799.98,2025-11-21,West,pending,0
+ORD47768,CUST7619,Customer_7727,P008,Pen Set,Office Supplies,4,19.99,79.96,2025-10-20,Central,pending,0
+ORD52348,CUST1009,Customer_9944,P005,Desk Chair,Furniture,5,199.99,999.95,2025-11-18,West,pending,0
+ORD45806,CUST9674,Customer_2503,P003,Keyboard,Electronics,5,79.99,399.95,2025-11-15,West,shipped,0
+ORD47891,CUST1415,Customer_4304,P003,Keyboard,Electronics,4,79.99,319.96,2025-10-31,Central,shipped,0
+ORD39749,CUST1598,Customer_4189,P007,Notebook,Office Supplies,5,9.99,49.95,2025-11-02,East,completed,0
+ORD70324,CUST6719,Customer_2213,P008,Pen Set,Office Supplies,4,19.99,79.96,2025-11-24,South,completed,0
+ORD42586,CUST9096,Customer_5346,P007,Notebook,Office Supplies,4,9.99,39.96,2025-11-21,West,cancelled,0
+ORD17751,CUST4815,Customer_7147,P002,Mouse,Electronics,1,29.0903,29.09,2025-10-10,Central,completed,0.03
+ORD93457,CUST1693,Customer_4799,P008,Pen Set,Office Supplies,5,,99.95,2025-10-23,East,shipped,0
+ORD63695,CUST7041,Customer_4293,P001,Laptop,Electronics,5,999.99,4999.95,invalid-date,West,shipped,0
+ORD59280,CUST8888,Customer_3344,P002,Mouse,Electronics,2,29.99,59.98,2025-09-30,Central,completed,0
+ORD65560,CUST9571,Customer_2223,P003,Keyboard,Electronics,3,79.99,239.97,2025-09-13,North,shipped,0
+ORD13156,CUST5426,Customer_3210,P002,Mouse,Electronics,3,29.99,89.97,2025-09-23,North,pending,0
+ORD29393,CUST7716,Customer_1203,P006,Desk,Furniture,4,399.99,1599.96,2025-11-12,East,pending,0
+ORD32903,CUST3696,Customer_6543,P007,Notebook,Office Supplies,4,9.3906,37.56,2025-09-27,North,cancelled,0.06
+ORD56481,CUST9530,Customer_5179,P005,Desk Chair,Furniture,5,199.99,999.95,2025-10-09,South,pending,0
+ORD36051,CUST1934,Customer_1669,P007,Notebook,Office Supplies,2,9.99,19.98,2025-09-28,East,cancelled,0
+ORD10899,CUST9749,Customer_7665,P002,Mouse,Electronics,4,29.99,119.96,2025-12-01,North,pending,0
+ORD66346,CUST7852,Customer_5084,P002,Mouse,Electronics,2,26.091299999999997,52.18,2025-10-07,North,shipped,0.13
+ORD12830,CUST4689,Customer_9868,P004,Monitor,Electronics,2,299.99,599.98,2025-09-23,Central,shipped,0
+ORD77313,CUST4587,,P004,Monitor,Electronics,5,245.9918,1229.96,2025-11-02,South,cancelled,0.18
+ORD60570,CUST1162,Customer_6291,P006,Desk,Furniture,4,399.99,1599.96,2025-09-16,Central,pending,0
+ORD15499,CUST2968,Customer_4862,P005,Desk Chair,Furniture,3,199.99,599.97,2025-11-17,Central,shipped,0
+ORD58009,CUST6582,Customer_4300,P002,Mouse,Electronics,3,26.991,80.97,2025-10-16,East,completed,0.1
+ORD24395,CUST3080,Customer_4413,P003,Keyboard,Electronics,3,79.99,239.97,2025-10-01,West,cancelled,0
+ORD81413,CUST3139,Customer_5187,P003,Keyboard,Electronics,3,79.99,239.97,2025-11-18,East,pending,0
+ORD82861,CUST3271,Customer_5182,P006,Desk,Furniture,1,399.99,399.99,2025-10-24,North,pending,0
+ORD74151,CUST3512,Customer_5897,P008,Pen Set,Office Supplies,4,19.99,79.96,2025-09-17,Central,cancelled,0
+ORD12388,CUST7198,Customer_9733,P004,Monitor,Electronics,5,299.99,1499.95,2025-10-10,West,cancelled,0
+ORD98258,CUST1525,Customer_6871,P008,Pen Set,Office Supplies,1,19.99,19.99,2025-12-11,Central,shipped,0
+ORD25959,CUST3982,Customer_6455,P007,Notebook,Office Supplies,1,9.99,9.99,2025-11-27,West,cancelled,0
+ORD28965,CUST8517,Customer_8132,P003,Keyboard,Electronics,1,79.99,79.99,2025-10-31,South,shipped,0
+ORD87779,CUST8209,Customer_2386,P007,Notebook,Office Supplies,5,9.99,49.95,2025-11-10,Central,completed,0
+ORD98241,CUST8466,Customer_4172,P007,Notebook,Office Supplies,2,9.3906,18.78,2025-10-17,East,completed,0.06
+ORD12638,CUST1150,Customer_4804,P008,Pen Set,Office Supplies,1,19.99,19.99,2025-11-06,West,shipped,0
+ORD51905,CUST1152,Customer_4357,P008,Pen Set,Office Supplies,3,19.99,59.97,2025-10-29,South,cancelled,0
+ORD52311,CUST7368,,P001,Laptop,Electronics,2,999.99,1999.98,2025-11-10,East,completed,0
+ORD30836,CUST1195,Customer_4552,P006,Desk,Furniture,2,399.99,799.98,2025-11-10,North,completed,0
+ORD20340,CUST7728,Customer_6270,P006,Desk,Furniture,5,399.99,1999.95,2025-11-08,Central,shipped,0
+ORD65441,CUST2712,Customer_2486,P001,Laptop,Electronics,5,999.99,4999.95,2025-11-14,Central,completed,0
+ORD45928,CUST2285,Customer_1594,P007,Notebook,Office Supplies,2,9.8901,19.78,2025-10-23,East,shipped,0.01
+ORD67580,CUST4351,Customer_6390,P002,Mouse,Electronics,3,29.99,89.97,2025-10-14,West,shipped,0
+ORD87853,CUST6690,Customer_3021,P005,Desk Chair,Furniture,4,199.99,799.96,2025-09-27,Central,pending,0
+ORD89495,CUST7907,,P003,Keyboard,Electronics,3,79.99,239.97,2025-09-27,Central,pending,0
+ORD87807,CUST4606,Customer_2467,P008,Pen Set,Office Supplies,2,19.99,39.98,2025-11-28,West,pending,0
+ORD30816,CUST2382,Customer_2619,P001,Laptop,Electronics,1,999.99,999.99,2025-10-11,West,cancelled,0
+ORD76516,CUST6825,Customer_1666,P007,Notebook,Office Supplies,4,9.99,39.96,2025-11-20,East,cancelled,0
+ORD10848,CUST6893,Customer_3773,P004,Monitor,Electronics,2,299.99,599.98,2025-09-12,West,cancelled,0
+ORD38294,CUST9426,Customer_1119,P002,Mouse,Electronics,2,28.790399999999998,57.58,2025-09-23,North,cancelled,0.04
+ORD51626,CUST2228,Customer_7589,P004,Monitor,Electronics,5,299.99,1499.95,2025-12-07,West,cancelled,0
+ORD23137,CUST1887,Customer_4944,P005,Desk Chair,Furniture,2,189.9905,379.98,2025-11-12,Central,cancelled,0.05
+ORD35264,CUST9949,Customer_3548,P005,Desk Chair,Furniture,1,175.99120000000002,175.99,2025-11-11,East,cancelled,0.12
+ORD90922,CUST9787,Customer_2311,P006,Desk,Furniture,4,399.99,1599.96,2025-10-14,North,cancelled,0
+ORD41140,CUST8853,Customer_9057,P003,Keyboard,Electronics,3,79.99,239.97,2025-09-16,West,completed,0.0
+ORD86257,CUST6165,Customer_8942,P005,Desk Chair,Furniture,5,199.99,999.95,2025-11-09,Central,completed,0
+ORD39843,CUST3928,Customer_7768,P008,Pen Set,Office Supplies,5,19.99,99.95,2025-10-26,North,pending,0
+ORD10703,CUST6051,Customer_7772,P008,Pen Set,Office Supplies,2,18.5907,37.18,invalid-date,West,pending,0.07
+ORD14719,CUST7422,Customer_4665,P006,Desk,Furniture,5,399.99,1999.95,2025-10-17,East,pending,0
+ORD16651,CUST5725,Customer_2014,P004,Monitor,Electronics,5,293.9902,1469.95,2025-09-29,East,shipped,0.02
+ORD60778,CUST6907,Customer_4472,P003,Keyboard,Electronics,4,79.99,319.96,2025-11-25,East,cancelled,0
+ORD33033,CUST7758,Customer_5120,P004,Monitor,Electronics,5,,1499.95,2025-11-26,East,shipped,0
+ORD27683,CUST7584,Customer_4655,P008,Pen Set,Office Supplies,3,19.99,59.97,2025-09-25,South,shipped,0
+ORD38973,CUST8601,Customer_8813,P004,Monitor,Electronics,3,299.99,899.97,2025-10-26,West,completed,0
+ORD94044,CUST8833,,P008,Pen Set,Office Supplies,1,19.99,19.99,2025-09-13,West,cancelled,0
+ORD11828,CUST4687,Customer_7161,P004,Monitor,Electronics,2,,599.98,2025-10-16,North,pending,0
+ORD43286,CUST3538,Customer_8874,P008,Pen Set,Office Supplies,3,19.99,59.97,2025-11-08,North,completed,0
+ORD53641,CUST5781,Customer_9796,P004,Monitor,Electronics,2,299.99,599.98,2025-10-31,West,pending,0
+ORD26877,CUST1146,,P004,Monitor,Electronics,2,299.99,599.98,2025-10-26,North,pending,0
+ORD67214,CUST2455,Customer_4197,P002,Mouse,Electronics,3,28.790399999999998,86.37,2025-09-13,North,shipped,0.04
+ORD30792,CUST8751,,P007,Notebook,Office Supplies,3,8.0919,24.28,2025-11-29,Central,shipped,0.19
+ORD64755,CUST1024,Customer_9518,P002,Mouse,Electronics,5,29.99,149.95,2025-10-16,North,cancelled,0
+ORD40131,CUST3667,Customer_4415,P001,Laptop,Electronics,4,809.9919000000001,3239.97,2025-11-07,Central,shipped,0.19
+ORD93420,CUST8020,Customer_3201,P008,Pen Set,Office Supplies,5,16.5917,82.96,2025-11-02,Central,completed,0.17
+ORD52325,CUST8994,Customer_1411,P004,Monitor,Electronics,4,299.99,1199.96,2025-11-24,West,shipped,0
+ORD64880,CUST5326,Customer_9699,P007,Notebook,Office Supplies,1,9.99,9.99,2025-09-28,South,cancelled,0
+ORD19259,CUST5413,Customer_4232,P004,Monitor,Electronics,4,299.99,1199.96,2025-11-22,South,completed,0
+ORD57890,CUST7914,Customer_1500,P005,Desk Chair,Furniture,3,199.99,599.97,2025-11-18,North,pending,0
+ORD87378,CUST1943,Customer_5646,P005,Desk Chair,Furniture,5,199.99,999.95,2025-09-30,North,pending,0
+ORD41941,CUST9168,Customer_5777,P004,Monitor,Electronics,4,299.99,1199.96,2025-10-30,West,completed,0
+ORD38891,CUST7578,Customer_7330,P003,Keyboard,Electronics,4,79.99,319.96,2025-10-09,East,shipped,0
+ORD63950,CUST7636,Customer_5147,P002,Mouse,Electronics,3,29.99,89.97,2025-12-04,South,cancelled,0
+ORD42754,CUST4794,Customer_1399,P003,Keyboard,Electronics,5,79.99,399.95,2025-09-12,Central,cancelled,0
+ORD73229,CUST4740,Customer_7930,P005,Desk Chair,Furniture,4,199.99,799.96,2025-10-26,South,pending,0
+ORD62870,CUST8635,Customer_8854,P006,Desk,Furniture,3,,1199.97,2025-10-12,North,pending,0
+ORD25325,CUST3216,Customer_3332,P002,Mouse,Electronics,3,29.99,89.97,2025-11-02,West,pending,0
+ORD56203,CUST9236,,P004,Monitor,Electronics,4,299.99,1199.96,2025-10-15,East,completed,0
+ORD82121,CUST5310,Customer_4416,P001,Laptop,Electronics,1,849.9915,849.99,2025-09-25,West,shipped,0.15
+ORD97611,CUST4185,Customer_7853,P003,Keyboard,Electronics,4,77.5903,310.36,2025-09-19,North,pending,0.03
+ORD67630,CUST9522,Customer_5022,P005,Desk Chair,Furniture,4,199.99,799.96,2025-11-13,South,pending,0
+ORD44933,CUST1134,Customer_7044,P003,Keyboard,Electronics,2,79.1901,158.38,2025-10-24,North,shipped,0.01
+ORD16818,CUST1970,Customer_5226,P005,Desk Chair,Furniture,1,199.99,199.99,2025-11-15,North,shipped,0
+ORD35536,CUST3919,Customer_1408,P003,Keyboard,Electronics,2,77.5903,155.18,2025-11-09,West,shipped,0.03
